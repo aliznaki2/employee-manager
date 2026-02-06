@@ -1,0 +1,11 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "Ali Znaki",
+      "email": "ali@gmail.com",
+      "poste": "Frontend Developer",
+      "status": "Actif"
+    }
+  ]
+}
