@@ -4,8 +4,113 @@
       "id": "1",
       "name": "Ali Znaki",
       "email": "ali@gmail.com",
+      "phone": "+212 6 12 34 56 78",
       "poste": "Frontend Developer",
-      "status": "Actif"
+      "department": "Développement",
+      "status": "Actif",
+      "hireDate": "2024-01-15"
+    },
+    {
+      "id": "2",
+      "name": "Sara Benali",
+      "email": "sara.benali@gmail.com",
+      "phone": "+212 6 23 45 67 89",
+      "poste": "UI/UX Designer",
+      "department": "Design",
+      "status": "Actif",
+      "hireDate": "2024-03-20"
+    },
+    {
+      "id": "3",
+      "name": "Youssef Amrani",
+      "email": "youssef.amrani@gmail.com",
+      "phone": "+212 6 34 56 78 90",
+      "poste": "Backend Developer",
+      "department": "Développement",
+      "status": "Actif",
+      "hireDate": "2023-11-05"
+    },
+    {
+      "id": "4",
+      "name": "Fatima Zahra El Idrissi",
+      "email": "fatima.elidrissi@gmail.com",
+      "phone": "+212 6 45 67 89 01",
+      "poste": "Chef de Projet",
+      "department": "Management",
+      "status": "Actif",
+      "hireDate": "2023-06-10"
+    },
+    {
+      "id": "5",
+      "name": "Karim Ouaddi",
+      "email": "karim.ouaddi@gmail.com",
+      "phone": "+212 6 56 78 90 12",
+      "poste": "DevOps Engineer",
+      "department": "Développement",
+      "status": "Inactif",
+      "hireDate": "2024-02-28"
+    },
+    {
+      "id": "6",
+      "name": "Nadia Chraibi",
+      "email": "nadia.chraibi@gmail.com",
+      "phone": "+212 6 67 89 01 23",
+      "poste": "Responsable RH",
+      "department": "Ressources Humaines",
+      "status": "Actif",
+      "hireDate": "2022-09-01"
+    },
+    {
+      "id": "7",
+      "name": "Omar Tazi",
+      "email": "omar.tazi@gmail.com",
+      "phone": "+212 6 78 90 12 34",
+      "poste": "Comptable",
+      "department": "Finance",
+      "status": "Actif",
+      "hireDate": "2023-04-15"
+    },
+    {
+      "id": "8",
+      "name": "Leila Hajji",
+      "email": "leila.hajji@gmail.com",
+      "phone": "+212 6 89 01 23 45",
+      "poste": "Stagiaire Marketing",
+      "department": "Marketing",
+      "status": "Inactif",
+      "hireDate": "2025-01-10"
+    }
+  ],
+  "departments": [
+    {
+      "id": "1",
+      "name": "Développement",
+      "description": "Équipe de développement logiciel"
+    },
+    {
+      "id": "2",
+      "name": "Design",
+      "description": "Équipe de design UI/UX"
+    },
+    {
+      "id": "3",
+      "name": "Management",
+      "description": "Gestion de projets et direction"
+    },
+    {
+      "id": "4",
+      "name": "Ressources Humaines",
+      "description": "Gestion du personnel"
+    },
+    {
+      "id": "5",
+      "name": "Finance",
+      "description": "Comptabilité et finances"
+    },
+    {
+      "id": "6",
+      "name": "Marketing",
+      "description": "Marketing et communication"
     }
   ]
 }
